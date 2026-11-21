@@ -1,26 +1,21 @@
-# ForgeFlow
+# ForgeFlow Lite
 
-التطبيق الاحترافي لتحرير الفيديو، رفع معدل الإطارات وتحسين الدقة، مع أدوات تصدير متقدمة مدمجة.
+تطبيق مجاني لتحرير الفيديو وتحسينه على Windows. لا يحتاج إلى حساب أو مفتاح
+ترخيص أو تفعيل، ولا يفرض حدًا على المعالجة أو التصدير.
 
 ## أحدث إصدار
 
-**ForgeFlow Lite 1.1.3**
+**ForgeFlow Lite 1.2.1**
+
+- [تحميل المثبّت مجانًا](https://github.com/Abo7atem/ForgeFlowAPP/releases/latest)
+- [ملاحظات الإصدار 1.2.1](RELEASE_NOTES_1.2.1.md)
+- [الشيفرة المصدرية المفتوحة بترخيص MIT](https://github.com/Abo7atem/ForgeFlow)
+- [إشعارات تراخيص الأدوات والنماذج المضمّنة](https://github.com/Abo7atem/ForgeFlow/blob/main/docs/third-party-notices.md)
 
 ![ForgeFlow 1.1.1](assets/ForgeFlow_1.1.1_TikTok.png)
 
-- [تحميل آخر إصدار](https://github.com/Abo7atem/ForgeFlowAPP/releases/latest)
-- [مزايا الإصدار 1.1.3](RELEASE_NOTES_1.1.3.md)
+يبقى لكل أداة أو نموذج مضمّن ترخيصه الخاص، كما هو موضح في إشعارات الطرف الثالث.
 
-> هذا المستودع مخصص لنسخ العملاء وملفات الإصدار والتحديثات فقط. كود المصدر محفوظ في مستودع التطوير الخاص.
+المشروع: [github.com/Abo7atem/ForgeFlow](https://github.com/Abo7atem/ForgeFlow)
 
-## التحقق من الملف
-
-اسم المثبت: `ForgeFlow_Lite_Setup_1.1.3.exe`
-
-SHA-256:
-
-`F088BD9986C0F0379140096F455DB2EE0A5969D0392938429D4BFC466AA84969`
-
-## ForgeFlow
-
-[creators.sa/a7atem](https://creators.sa/a7atem)
+المطوّر: [@abo_7atemm](https://x.com/abo_7atemm)
